@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>COFFEE-CO</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;800&amp;family=Courier+Prime:wght@700&amp;family=DM+Serif+Display&amp;display=swap">
+<style>
+body{margin:0}
+a{color:#6b3f22}a:hover{color:#3b2314}
+.f{display:flex;flex-direction:column;gap:6px;font-weight:500}
+.f input,.f select{height:48px;box-sizing:border-box;width:100%;padding:0 14px;border:1px solid #9c7a5b;border-radius:12px;background:#fff;color:#3b2314;font:inherit}
+.c{position:absolute;inset:0;pointer-events:none}
+.c i{position:absolute;left:50%;top:50%;width:8px;height:13px;border-radius:2px;opacity:0;animation:b 1.6s ease-out}
+@keyframes b{0%{opacity:1;transform:translate(0,0)}70%{opacity:1;transform:translate(var(--x),var(--y)) rotate(var(--r))}100%{opacity:0;transform:translate(var(--x),calc(var(--y) + 60px)) rotate(var(--r))}}
+@media (prefers-reduced-motion: reduce){.c{display:none}}
+.in{animation:in .8s ease both}
+@keyframes in{from{opacity:0;transform:scale(.05)}}
+@media (prefers-reduced-motion: reduce){.in{animation:none}form{transition:none!important}}
+.tf,form{animation:tf .6s ease}
+@keyframes tf{from{opacity:0}}
+@media (prefers-reduced-motion: reduce){.tf,form{animation:none}}
+.w span{display:inline-block;white-space:nowrap}
+.w i{display:inline-block;font-style:normal;animation:w 1.4s ease-in-out infinite}
+@keyframes w{0%,60%,100%{transform:translateY(0)}30%{transform:translateY(-10px)}}
+@media (prefers-reduced-motion: reduce){.w i{animation:none}}
+</style>
+</head>
+<body>
+<div dir="rtl" style="position: relative; min-height: 100vh; padding: 40px 16px; box-sizing: border-box; font-family: Heebo, sans-serif; color: #3b2314; background: #e9d8bd">
+<svg aria-hidden="true" width="100%" height="100%" style="position: absolute; inset: 0">
+<defs><pattern id="p" width="240" height="480" patternUnits="userSpaceOnUse">
+<path fill="#efe1c8" d="M0 0h120v120H0zM120 120h120v120H120zM0 240h120v120H0zM120 360h120v120H120z"/><path fill="#c9a57e" d="M120 0h120v120H120zM0 120h120v120H0zM120 240h120v120H120zM0 360h120v120H0z"/>
+<g fill="none" stroke="#6b3f22" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+<g transform="rotate(-30 40 50)"><ellipse cx="40" cy="50" rx="17" ry="25"/><path d="M40 26c-12 16 12 32 0 48"/></g>
+<g transform="rotate(35 80 72)"><ellipse cx="80" cy="72" rx="17" ry="25"/><path d="M80 48c-12 16 12 32 0 48"/></g>
+<path d="M150 52h50v22a25 22 0 0 1-50 0zM200 58c18-2 18 24-3 24M145 102h62M166 40c-8-8 8-12 0-22M184 40c-8-8 8-12 0-22"/>
+<path d="M18 196h84l-12 24H30zM22 196c4-36 72-36 76 0M42 180l12 14M58 176l12 16M74 180l-20 14M46 162c-7-7 7-10 0-18M72 162c-7-7 7-10 0-18"/>
+<path d="M142 214v-28c-18-8-8-30 12-30h52c20 0 30 22 12 30v28zM162 164l-8 18M184 164l-8 18M206 164l-8 18"/>
+<path transform="translate(0 240)" d="M16 82C10 56 32 34 60 34C88 34 110 56 104 82C102 91 92 90 88 80C83 68 73 61 60 61C47 61 37 68 32 80C28 90 18 91 16 82ZM48 35C41 43 42 54 49 62M72 35C79 43 78 54 71 62M25 49C24 60 28 68 35 73M95 49C96 60 92 68 85 73"/>
+<path transform="translate(120 360)" d="M16 82C10 56 32 34 60 34C88 34 110 56 104 82C102 91 92 90 88 80C83 68 73 61 60 61C47 61 37 68 32 80C28 90 18 91 16 82ZM48 35C41 43 42 54 49 62M72 35C79 43 78 54 71 62M25 49C24 60 28 68 35 73M95 49C96 60 92 68 85 73"/>
+<path d="M150 292h50v22a25 22 0 0 1-50 0zM200 298c18-2 18 24-3 24M145 342h62M166 280c-8-8 8-12 0-22M184 280c-8-8 8-12 0-22"/>
+<path d="M18 436h84l-12 24H30zM22 436c4-36 72-36 76 0M42 420l12 14M58 416l12 16M74 420l-20 14M46 402c-7-7 7-10 0-18M72 402c-7-7 7-10 0-18"/>
+</g>
+<path fill="none" stroke="#fff8ec" stroke-width="2" stroke-dasharray="6 6" d="M120 0v480M0 0v480M0 0h240M0 120h240M0 240h240M0 360h240"/>
+</pattern></defs>
+<rect width="100%" height="100%" fill="url(#p)"/>
+</svg>
+<main style="position: relative; max-width: 420px; margin: 0 auto; background: rgba(251,245,234,.3); -webkit-backdrop-filter: blur(5px); backdrop-filter: blur(5px); border-radius: 24px; overflow: hidden; box-shadow: 0 12px 40px rgba(59,35,20,.35)">
+<header style="background: #4a2c1a; color: #fbf5ea; text-align: center; padding: 32px 20px">
+<h1 style="margin: 0; font-family: 'DM Serif Display', Georgia, serif; font-size: 44px; font-weight: 400; line-height: 1.2"><bdi dir="ltr" style="display: block">COFFEE-CO</bdi><bdi dir="ltr" style="display: block; font-family: 'Courier Prime', 'Courier New', monospace; font-size: 20px; font-weight: 700; letter-spacing: 2px; margin-top: 6px">CAFÈ &amp; BAKERY</bdi></h1>
+</header>
+<div id="coffee" hidden>
+<div class="tf" style="padding: 72px 24px; text-align: center"><h2 class="w" aria-label="היי! לכו שתו כבר את הקפה שלכם! למה אתם עדיין פה?" style="margin: 0; font-size: 28px; line-height: 1.9"><span><i style="animation-delay:-3.00s">ה</i><i style="animation-delay:-2.94s">י</i><i style="animation-delay:-2.88s">י</i><i style="animation-delay:-2.82s">!</i></span> <span><i style="animation-delay:-2.76s">ל</i><i style="animation-delay:-2.70s">כ</i><i style="animation-delay:-2.64s">ו</i></span> <span><i style="animation-delay:-2.58s">ש</i><i style="animation-delay:-2.52s">ת</i><i style="animation-delay:-2.46s">ו</i></span> <span><i style="animation-delay:-2.40s">כ</i><i style="animation-delay:-2.34s">ב</i><i style="animation-delay:-2.28s">ר</i></span> <span><i style="animation-delay:-2.22s">א</i><i style="animation-delay:-2.16s">ת</i></span> <span><i style="animation-delay:-2.10s">ה</i><i style="animation-delay:-2.04s">ק</i><i style="animation-delay:-1.98s">פ</i><i style="animation-delay:-1.92s">ה</i></span> <span><i style="animation-delay:-1.86s">ש</i><i style="animation-delay:-1.80s">ל</i><i style="animation-delay:-1.74s">כ</i><i style="animation-delay:-1.68s">ם</i><i style="animation-delay:-1.62s">!</i></span> <span><i style="animation-delay:-1.56s">ל</i><i style="animation-delay:-1.50s">מ</i><i style="animation-delay:-1.44s">ה</i></span> <span><i style="animation-delay:-1.38s">א</i><i style="animation-delay:-1.32s">ת</i><i style="animation-delay:-1.26s">ם</i></span> <span><i style="animation-delay:-1.20s">ע</i><i style="animation-delay:-1.14s">ד</i><i style="animation-delay:-1.08s">י</i><i style="animation-delay:-1.02s">י</i><i style="animation-delay:-0.96s">ן</i></span> <span><i style="animation-delay:-0.90s">פ</i><i style="animation-delay:-0.84s">ה</i><i style="animation-delay:-0.78s">?</i></span></h2></div>
+</div>
+<div id="thanks" hidden>
+<div role="status" class="in" style="position: relative; padding: 72px 24px; text-align: center"><div class="c" aria-hidden="true"><i style="background:#4a2c1a;--x:111px;--y:0px;--r:334deg"></i><i style="background:#6b3f22;--x:118px;--y:18px;--r:229deg"></i><i style="background:#c9a57e;--x:75px;--y:24px;--r:276deg"></i><i style="background:#9c7a5b;--x:103px;--y:52px;--r:239deg"></i><i style="background:#fbf5ea;--x:150px;--y:109px;--r:699deg"></i><i style="background:#4a2c1a;--x:68px;--y:68px;--r:218deg"></i><i style="background:#6b3f22;--x:47px;--y:65px;--r:624deg"></i><i style="background:#c9a57e;--x:55px;--y:109px;--r:251deg"></i><i style="background:#9c7a5b;--x:30px;--y:95px;--r:272deg"></i><i style="background:#fbf5ea;--x:21px;--y:138px;--r:614deg"></i><i style="background:#4a2c1a;--x:0px;--y:77px;--r:306deg"></i><i style="background:#6b3f22;--x:-15px;--y:96px;--r:243deg"></i><i style="background:#c9a57e;--x:-44px;--y:136px;--r:586deg"></i><i style="background:#9c7a5b;--x:-34px;--y:67px;--r:406deg"></i><i style="background:#fbf5ea;--x:-44px;--y:60px;--r:316deg"></i><i style="background:#4a2c1a;--x:-75px;--y:75px;--r:609deg"></i><i style="background:#6b3f22;--x:-71px;--y:51px;--r:300deg"></i><i style="background:#c9a57e;--x:-127px;--y:64px;--r:495deg"></i><i style="background:#9c7a5b;--x:-134px;--y:43px;--r:365deg"></i><i style="background:#fbf5ea;--x:-81px;--y:12px;--r:372deg"></i><i style="background:#4a2c1a;--x:-117px;--y:0px;--r:279deg"></i><i style="background:#6b3f22;--x:-138px;--y:-21px;--r:244deg"></i><i style="background:#c9a57e;--x:-135px;--y:-43px;--r:241deg"></i><i style="background:#9c7a5b;--x:-132px;--y:-67px;--r:390deg"></i><i style="background:#fbf5ea;--x:-107px;--y:-78px;--r:617deg"></i><i style="background:#4a2c1a;--x:-119px;--y:-119px;--r:501deg"></i><i style="background:#6b3f22;--x:-75px;--y:-104px;--r:644deg"></i><i style="background:#c9a57e;--x:-52px;--y:-103px;--r:486deg"></i><i style="background:#9c7a5b;--x:-31px;--y:-96px;--r:364deg"></i><i style="background:#fbf5ea;--x:-24px;--y:-157px;--r:429deg"></i><i style="background:#4a2c1a;--x:0px;--y:-80px;--r:487deg"></i><i style="background:#6b3f22;--x:21px;--y:-135px;--r:686deg"></i><i style="background:#c9a57e;--x:56px;--y:-173px;--r:531deg"></i><i style="background:#9c7a5b;--x:74px;--y:-145px;--r:639deg"></i><i style="background:#fbf5ea;--x:62px;--y:-85px;--r:254deg"></i><i style="background:#4a2c1a;--x:60px;--y:-60px;--r:704deg"></i><i style="background:#6b3f22;--x:99px;--y:-72px;--r:348deg"></i><i style="background:#c9a57e;--x:147px;--y:-75px;--r:530deg"></i><i style="background:#9c7a5b;--x:84px;--y:-27px;--r:680deg"></i><i style="background:#fbf5ea;--x:121px;--y:-19px;--r:220deg"></i></div><h2 style="margin: 0; font-size: 26px; line-height: 1.5">היינו חברים לפני, עכשיו אנחנו החברים הכי טובים!</h2><p style="margin: 14px 0 0; font-size: 15px">תודה שהצטרפת!</p></div>
+</div>
+<div id="terms" hidden>
+<div class="tf" style="padding: 24px; background: #fbf5ea; font-size: 15px; line-height: 1.6">
+<button type="button" data-close style="min-height: 44px; padding: 0 24px; border: 0; border-radius: 22px; background: #6b3f22; color: #fff8ec; font: 800 16px Heebo, sans-serif; cursor: pointer">חזרה לטופס</button>
+<p>תקנון מועדון הלקוחות ומדיניות פרטיות</p>
+<p>COFFEE CO</p>
+<p>שם החברה המפעילה: בן אנד רז שירותים בע״מ</p>
+<p>שם העסק: COFFEE CO</p>
+<p>כתובת העסק: בית אל 14, תל אביב</p>
+<h3>1. כללי</h3>
+<p>1.1 תקנון זה מסדיר את ההצטרפות והשימוש במועדון הלקוחות של COFFEE CO.</p>
+<p>1.2 ההצטרפות למועדון והשימוש בו כפופים לתנאים המפורטים בתקנון זה ולהוראות הדין בישראל.</p>
+<p>1.3 החברה רשאית לעדכן את התקנון מעת לעת, בכפוף להוראות הדין. נוסח מעודכן יפורסם בערוצים הרשמיים של העסק.</p>
+<h3>2. הצטרפות למועדון</h3>
+<p>2.1 ההצטרפות למועדון היא אישית ומיועדת ללקוחות המעוניינים לקבל שירותים והטבות מטעם העסק.</p>
+<p>2.2 ההצטרפות תתבצע באמצעות מסירת הפרטים האישיים הנדרשים בטופס ההצטרפות או באמצעי דיגיטלי אחר של העסק.</p>
+<p>2.3 מסירת פרטים כוזבים, חלקיים או שגויים עלולה למנוע את השלמת ההרשמה או את מתן השירות.</p>
+<p>2.4 כל חבר מועדון אחראי לעדכן את פרטיו במקרה של שינוי.</p>
+<h3>3. איסוף מידע אישי</h3>
+<p>3.1 במסגרת ההצטרפות למועדון, החברה עשויה לאסוף את הפרטים הבאים:</p>
+<ul>
+<li><p>שם פרטי ושם משפחה.</p></li>
+<li><p>מספר טלפון נייד.</p></li>
+<li><p>כתובת דואר אלקטרוני, ככל שנמסרה.</p></li>
+<li><p>תאריך לידה, ככל שנמסר.</p></li>
+<li><p>היסטוריית רכישות או שימוש בהטבות, ככל שהמערכת מתעדת מידע זה.</p></li>
+</ul>
+<p>3.2 מסירת המידע תיעשה מרצון, בכפוף לפרטים הנדרשים לצורך ההצטרפות והשירות.</p>
+<p>3.3 החברה לא תאסוף מידע שאינו נחוץ למטרות המועדון, אלא אם קיים לכך בסיס חוקי מתאים.</p>
+<h3>4. מטרות השימוש במידע</h3>
+<p>המידע האישי שיימסר לחברה ישמש למטרות הבאות בלבד:</p>
+<p>4.1 ניהול מועדון הלקוחות וזיהוי חברי המועדון.</p>
+<p>4.2 ניהול ועדכון פרטי החברות.</p>
+<p>4.3 מתן שירות אישי לחברי המועדון.</p>
+<p>4.4 ניהול הטבות, צבירת זכויות ומימושן, ככל שיוצעו במסגרת המועדון.</p>
+<p>4.5 טיפול בפניות, בירורים ובקשות של חברי המועדון.</p>
+<p>4.6 עמידה בחובות החברה על פי דין.</p>
+<h3>5. מבצעים, הטבות והטבות לחברי מועדון</h3>
+<p>5.1 החברה רשאית להציע לחברי מועדון COFFEE CO מבצעים, הנחות, הטבות, קופונים, הטבות אישיות ומבצעים מיוחדים, בהתאם לשיקול דעתה.</p>
+<p>5.2 החברה רשאית בכל עת להוסיף מבצעים חדשים, לשנות מבצעים קיימים, לעדכן את תנאיהם, להחליף הטבות או להפסיק מבצעים, כולם או חלקם, בכפוף להוראות הדין.</p>
+<p>5.3 החברה רשאית לקבוע לכל מבצע תנאים ייחודיים, לרבות:</p>
+<ul>
+<li><p>תקופת המבצע ותאריך סיומו.</p></li>
+<li><p>מוצרים ומשקאות המשתתפים במבצע.</p></li>
+<li><p>גובה ההנחה או שווי ההטבה.</p></li>
+<li><p>מספר המימושים המותרים לכל חבר מועדון.</p></li>
+<li><p>הגבלת המבצע לשעות, ימים או מועדים מסוימים.</p></li>
+<li><p>הגבלת המבצע למלאי קיים.</p></li>
+<li><p>הגבלת כפל מבצעים והנחות.</p></li>
+<li><p>תנאי זכאות נוספים.</p></li>
+</ul>
+<p>5.4 אלא אם צוין אחרת במפורש, הטבות המועדון הן אישיות ואינן ניתנות להעברה, למכירה או להמרה לכסף.</p>
+<p>5.5 החברה רשאית להפסיק או לשנות מבצע במקרה של טעות בפרסום, תקלה טכנית, נסיבות בלתי צפויות, חשש להונאה או צורך תפעולי, בכפוף להוראות הדין ולזכויות שכבר נצברו או מומשו כדין.</p>
+<p>5.6 החברה רשאית לקבוע כי מבצעים מסוימים יהיו זמינים לחברי מועדון בלבד, לחברים חדשים בלבד או לקבוצות זכאים מוגדרות.</p>
+<p>5.7 במקרה של סתירה בין פרסום מבצע לבין תנאי המבצע המפורטים במעמד ההצעה, יפעל העסק בהתאם לדין ולחובת הצגת תנאי המבצע באופן ברור לצרכן.</p>
+<p>5.8 החברה לא תהיה רשאית לשלול בדיעבד הטבה שכבר מומשה כדין או זכות שהתגבשה ללקוח, אלא ככל שהדין מאפשר זאת.</p>
+<p>5.9 החברה רשאית להציע הטבות אישיות בהתאם לפעילות חבר המועדון, בכפוף למדיניות הפרטיות ולהוראות הדין.</p>
+<h3>6. שמירת המידע ואבטחתו</h3>
+<p>6.1 החברה תנקוט אמצעי אבטחה סבירים ומקובלים לשמירה על המידע האישי של חברי המועדון.</p>
+<p>6.2 הגישה למידע תוגבל לעובדים ולגורמים מורשים הזקוקים לו לצורך ביצוע תפקידם.</p>
+<p>6.3 החברה לא תמכור את פרטיהם האישיים של חברי המועדון לצדדים שלישיים.</p>
+<p>6.4 המידע יישמר למשך התקופה הנדרשת למטרות שלשמן נאסף, או בהתאם לחובות השמירה הקבועות בדין.</p>
+<h3>7. מסירת מידע לצדדים שלישיים</h3>
+<p>7.1 החברה לא תעביר מידע אישי של חברי המועדון לצדדים שלישיים, למעט במקרים הנדרשים לצורך תפעול המועדון, באמצעות ספקים מורשים, או כאשר קיימת חובה או סמכות חוקית לעשות כן.</p>
+<p>7.2 במקרה של שימוש בספקי שירות חיצוניים, החברה תפעל בהתאם להוראות הדין הנוגעות להגנה על מידע אישי.</p>
+<p>7.3 החברה תנקוט אמצעים מתאימים כדי להבטיח שהמידע יטופל למטרות שלשמן נמסר בלבד.</p>
+<h3>8. דיוור ועדכונים שיווקיים</h3>
+<p>8.1 הצטרפות למועדון אינה מהווה כשלעצמה הסכמה לקבלת פרסומות או הודעות שיווקיות.</p>
+<p>8.2 קבלת הודעות שיווקיות, מבצעים, הטבות ועדכונים תיעשה בכפוף לקבלת הסכמה נפרדת כנדרש לפי דין.</p>
+<p>8.3 חבר מועדון שהסכים לקבלת הודעות שיווקיות רשאי לבטל את הסכמתו בכל עת באמצעות אפשרות ההסרה שתופיע בהודעה או באמצעות פנייה לעסק.</p>
+<p>8.4 הסרה מרשימת הדיוור לא תגרום בהכרח לביטול החברות במועדון.</p>
+<h3>9. זכויות חברי המועדון</h3>
+<p>9.1 כל חבר מועדון רשאי לפנות לחברה בבקשה לעיין במידע האישי שנשמר עליו, בהתאם להוראות הדין.</p>
+<p>9.2 חבר מועדון רשאי לבקש תיקון מידע אישי שאינו נכון, שלם, ברור או מעודכן, בהתאם להוראות הדין.</p>
+<p>9.3 בקשות למחיקת מידע ייבחנו בהתאם להוראות הדין ולחובות השמירה החלות על החברה.</p>
+<p>9.4 ניתן לפנות לצוות COFFEE CO בבית העסק, ברחוב בית אל 14, תל אביב, לצורך בירורים בנושא מידע אישי.</p>
+<h3>10. הפסקת חברות במועדון</h3>
+<p>10.1 חבר מועדון רשאי לבקש להפסיק את חברותו בכל עת.</p>
+<p>10.2 לאחר קבלת בקשת ההסרה, החברה תפעל להפסקת החברות ולטיפול במידע האישי בהתאם להוראות הדין.</p>
+<p>10.3 הפסקת החברות אינה מחייבת מחיקה של מידע שהחברה מחויבת לשמור על פי דין.</p>
+<h3>11. אחריות ועדכונים</h3>
+<p>11.1 החברה תפעל לשמירה על סודיות המידע האישי ותנקוט אמצעי אבטחה סבירים.</p>
+<p>11.2 החברה אינה יכולה להבטיח הגנה מוחלטת מפני כל אירוע אבטחת מידע, אך תפעל בהתאם לחובותיה החוקיות.</p>
+<p>11.3 החברה רשאית לעדכן את מדיניות הפרטיות ואת תנאי המועדון בהתאם לשינויים בפעילותה או בדרישות הדין.</p>
+<h3>12. הסכמה לתקנון</h3>
+<p>12.1 הצטרפות למועדון מהווה אישור לכך שחבר המועדון קרא את תנאי ההצטרפות והבין את אופן הטיפול במידע האישי שלו, בהתאם לדין.</p>
+<p>12.2 ההסכמה לקבלת תוכן שיווקי תינתן בנפרד ואינה תנאי להצטרפות למועדון.</p>
+<button type="button" data-close style="min-height: 44px; padding: 0 24px; border: 0; border-radius: 22px; background: #6b3f22; color: #fff8ec; font: 800 16px Heebo, sans-serif; cursor: pointer">חזרה לטופס</button>
+</div>
+</div>
+<div id="formWrap">
+<form id="f" style="transition: transform .7s cubic-bezier(.6,-.28,.74,.05), opacity .7s ease-in; display: flex; flex-direction: column; gap: 16px; padding: 28px 24px">
+<div style="text-align: center">
+<h2 style="margin: 0; font-size: 23px"><span style="position: relative; display: inline-block">ב<svg aria-hidden="true" viewBox="0 0 24 24" style="position: absolute; top: -0.4em; right: -0.45em; width: 0.8em; height: 0.8em; transform: rotate(20deg); overflow: visible; pointer-events: none"><path d="M12 21C5 16 3 12 3 8.5C3 5.5 5.2 4 7.5 4C9.5 4 11.2 5.2 12 7C12.8 5.2 14.5 4 16.5 4C18.8 4 21 5.5 21 8.5C21 12 19 16 12 21Z" fill="none" stroke="#4a2c1a" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>ואו להיות חברים <span style="position: relative; display: inline-block">שלנו!<svg aria-hidden="true" viewBox="0 0 24 24" style="position: absolute; top: -0.4em; left: -0.6em; width: 0.8em; height: 0.8em; transform: rotate(-20deg); overflow: visible; pointer-events: none"><path d="M12 21C5 16 3 12 3 8.5C3 5.5 5.2 4 7.5 4C9.5 4 11.2 5.2 12 7C12.8 5.2 14.5 4 16.5 4C18.8 4 21 5.5 21 8.5C21 12 19 16 12 21Z" fill="none" stroke="#4a2c1a" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></h2>
+<p style="margin: 6px 0 0; color: #6b4a33">רק כמה פרטים ואנחנו חברים</p>
+</div>
+<label class="f">שם פרטי *<input type="text" required="required" autocomplete="given-name" pattern=".*\S.*"></label>
+<label class="f">שם משפחה *<input type="text" required="required" autocomplete="family-name" pattern=".*\S.*"></label>
+<label class="f">מספר טלפון *<input type="tel" required="required" inputmode="numeric" autocomplete="tel-national" dir="ltr" minlength="10" maxlength="10" pattern="05[0-9]{8}" title="יש להזין 10 ספרות שמתחילות ב-05"></label>
+<label class="f">תאריך יום הולדת *<input type="date" required="required" id="bday"></label>
+<label style="display: flex; gap: 10px; align-items: flex-start; font-size: 14px; line-height: 1.5; min-height: 44px"><input type="checkbox" required="required" style="width: 20px; height: 20px; flex: none; accent-color: #6b3f22"><span>קראתי את תנאי השימוש והפרטיות של המועדון (לצפייה <a href="#terms" id="open">בתקנון</a>). המועדון רשאי מעת לעת לשלוח לי הטבות ותוכן שיווקי באמצעות מסרונים ו/או דיוור אלקטרוני.</span></label>
+<button type="submit" style="height: 54px; border: 0; border-radius: 27px; background: #6b3f22; color: #fff8ec; font: 800 19px Heebo, sans-serif; cursor: pointer">שלח</button>
+<p id="msg" role="status" style="margin: 0; text-align: center; font-weight: 500"></p>
+</form>
+</div>
+<footer style="padding: 6px 12px 10px; text-align: center; font-size: 8px; color: #3b2314">פותח ונוצר ע״י: בן ארי</footer>
+</main>
+</div>
+<script>
+const $ = (id) => document.getElementById(id);
+const f = $('f');
+$('bday').max = (new Date().getFullYear() - 1) + '-12-31';
+const top_ = () => window.scrollTo(0, 0);
+f.querySelector('[type=submit]').addEventListener('click', () => {
+  $('msg').textContent = f.checkValidity() ? '' : 'יש למלא את כל השדות.';
+});
+f.addEventListener('submit', (e) => {
+  e.preventDefault();
+  f.querySelector('[type=submit]').disabled = true;
+  top_();
+  f.style.opacity = 0;
+  f.style.transform = 'scale(0) rotate(12deg)';
+  setTimeout(() => {
+    $('formWrap').hidden = true;
+    $('sent') && ($('sent').hidden = false);
+    $('thanks') && ($('thanks').hidden = false);
+    setTimeout(() => {
+      $('thanks').hidden = true;
+      $('coffee').hidden = false;
+    }, 30000);
+  }, 700);
+});
+$('open').addEventListener('click', (e) => {
+  e.preventDefault();
+  $('formWrap').hidden = true;
+  $('terms').hidden = false;
+  top_();
+});
+document.querySelectorAll('[data-close]').forEach((b) => b.addEventListener('click', () => {
+  $('terms').hidden = true;
+  $('formWrap').hidden = false;
+  top_();
+}));
+</script>
+</body>
+</html>
